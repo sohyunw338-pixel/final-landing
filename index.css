@@ -120,6 +120,7 @@ img {
 }
 
 .section1 .title {
+    font-family: 'Noto Serif TC', serif;
     grid-column: 1;
     grid-row: 1 / 5;
     margin-right: clamp(12px, 2vw, 30px);
